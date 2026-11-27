@@ -47,4 +47,18 @@ Node.js, Express, SQLite, HTML, CSS, JavaScript, GitHub, Render
 - PUT /api/complaints/:id - Update status
 - GET /api/reminders - Get complaints pending > 2 days
 
+## Group 4 Members & Roles
+
+| Member | Role |
+| --- | --- |
+| Member 1 | Project Lead / Backend Developer |
+| Member 2 | Frontend Developer - Complaint Form |
+| Member 3 | Frontend Developer - Dashboard |
+| Member 4 | Frontend Developer - Admin Panel |
+| Member 5 | Database & API Integration |
+| Member 6 | Testing & Deployment on Render |
+| Member 7 | Documentation & Presentation |
+
+## Contribution
+All 7 members contributed to design, development, testing and documentation of HostelFix.
 ## Run Locally
