@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><title>Student</title></head>
+<body><div class="container"><h2>Report Complaint</h2>
+<input id="title" placeholder="Title e.g. Broken Fan"><select id="category"><option>Electrical</option><option>Plumbing</option><option>Furniture</option><option>Other</option></select>
+<input id="hostel" placeholder="Hostel e.g. Hostel A"><input id="room" placeholder="Room e.g. 12"><textarea id="desc" placeholder="Describe problem"></textarea>
+<label>Upload Photo (A7)</label><input type="file" id="photo">
+<button onclick="send()">Submit Complaint</button><p id="msg"></p>
+<h2>My Complaints</h2><div id="list"></div></div>
+<script>
+async function send(){
+  const fd=new FormData(); fd.append('user_id', JSON.parse(localStorage.getItem('user')||'{}').id||1);
+  fd.append('title', document.getElementById('title').value); fd.append('category', document.getElementById('category').value);
+  fd.append('hostel', document.getElementById('hostel').value); fd.append('room', document.getElementById('room').value);
+  fd.append('description', document.getElementById('desc').value);
+  const f=document.getElementById('photo').files[0]; if(f) fd.append('photo',f);
+  const res=await fetch('/api/complaints',{method:'POST',body:fd}); const d=await res.json(); document.getElementById('msg').innerText=d.message||d.error; load();
+}
+async function load(){ const r=await fetch('/api/complaints'); const data=await r.json(); document.getElementById('list').innerHTML=data.map(c=>`<div class="card"><b>${c.title}</b> - ${c.hostel} Room ${c.room}<br>${c.status} ${c.photo_url?`<br><img src="${c.photo_url}" width="100%">`:''}</div>`).join('');}
+load();
+</script></body></html>
