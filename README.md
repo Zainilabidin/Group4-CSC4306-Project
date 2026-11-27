@@ -2,9 +2,9 @@
 Group 4 - Hostel Maintenance Complaints Desk - CSC4306 - Northwest University Kano
 # HostelFix - Hostel Complaint Management System
 
-Course: CSC 4306 - Group 4
-Live Demo: https://group4-csc4306-project.onrender.com
-GitHub: https://github.com/Zainilabidin/Group4-CSC4306-Project
+**Course**: CSC 4306 - Group 4
+**Live Demo***: https://group4-csc4306-project.onrender.com
+**GitHub**: https://github.com/Zainilabidin/Group4-CSC4306-Project
 
 ## Problem
 Students report hostel issues verbally or on paper. Complaints get lost, no tracking, no follow-up.
