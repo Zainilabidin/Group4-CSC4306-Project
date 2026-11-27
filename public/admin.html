@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><title>Admin</title></head>
+<body><div class="container"><h2>Admin - All Complaints</h2><div id="list"></div>
+<h3>Reminders - Pending > 2 Days</h3><div id="rem"></div></div>
+<script>
+async function load(){ const r=await fetch('/api/complaints'); const data=await r.json();
+document.getElementById('list').innerHTML=data.map(c=>`<div class="card"><b>${c.title}</b> - ${c.student_name||''} - ${c.hostel} Room ${c.room} - ${c.status}<br>${c.description||''}<br><select onchange="upd(${c.id},this.value)"><option>Pending</option><option>In Progress</option><option>Resolved</option></select></div>`).join('');
+const rr=await fetch('/api/reminders'); const rem=await rr.json(); document.getElementById('rem').innerHTML=rem.length?rem.map(c=>`<p>⚠️ ${c.title} - Pending > 2 days - Needs reminder</p>`).join(''):'<p>No old pending complaints</p>';}
+async function upd(id,s){ await fetch('/api/complaints/'+id,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:s})}); load();}
+load();
+</script></body></html>
