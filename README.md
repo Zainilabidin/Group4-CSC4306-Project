@@ -3,7 +3,7 @@ Group 4 - Hostel Maintenance Complaints Desk - CSC4306 - Northwest University Ka
 # HostelFix - Hostel Complaint Management System
 
 **Course**: CSC 4306 - Group 4
-**Live Demo***: https://group4-csc4306-project.onrender.com
+**Live Demo**: https://group4-csc4306-project.onrender.com
 **GitHub**: https://github.com/Zainilabidin/Group4-CSC4306-Project
 
 ## Problem
