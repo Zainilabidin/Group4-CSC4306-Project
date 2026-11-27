@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><title>Group 4 - HostelFix</title></head>
+<body><div class="container"><h1>HostelFix - NWU Kano</h1><p>Group 4 - Hostel Maintenance Complaints Desk</p>
+<input id="email" placeholder="Email - try student@test.com"><input id="password" type="password" placeholder="Password - student123">
+<button onclick="login()">Login</button><p id="msg"></p>
+<p>Demo: Student: student@test.com / student123<br>Admin: admin@test.com / admin123</p>
+<a href="dashboard.html">Student Dashboard</a> | <a href="admin.html">Admin Dashboard</a>
+</div><script>
+async function login(){
+  const email=document.getElementById('email').value;
+  const password=document.getElementById('password').value;
+  const res=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});
+  const d=await res.json();
+  if(d.error){document.getElementById('msg').innerText=d.error; return;}
+  localStorage.setItem('user',JSON.stringify(d));
+  if(d.role==='admin') location.href='admin.html'; else location.href='dashboard.html';
+}
+</script></body></html>
