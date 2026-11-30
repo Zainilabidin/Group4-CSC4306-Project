@@ -51,8 +51,8 @@ Node.js, Express, SQLite, HTML, CSS, JavaScript, GitHub, Render
 
 | Member | Role |
 | --- | --- |
-| MUHAMMADZAINILABIDINA SAMMANI- UG22CSC1052 | Project Lead / Backend Developer, Documentation & Presentation|
-| MARYAM MUHAMMAD YUSUF- UG22CSC1090 | Frontend Developer - Complaint Form |
+| MUHAMMADZAINILABIDINA SAMMANI- UG22CSC1052 | Project Lead / Backend Developer,Frontend Developer - Complaint Form |
+| MARYAM MUHAMMAD YUSUF- UG22CSC1090 | Documentation & Presentation |
 | NASIR ABDULLAHI- UG20CSC1083 | Frontend Developer - Dashboard |
 | AISHA ABUBAKAR DANGI- UG20CSC1025 | Frontend Developer - Admin Panel |
 | MUHAMMAD SANI SALISU- UG22CSC1033 | Database & API Integration |
