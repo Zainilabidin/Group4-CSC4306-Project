@@ -51,14 +51,14 @@ Node.js, Express, SQLite, HTML, CSS, JavaScript, GitHub, Render
 
 | Member | Role |
 | --- | --- |
-| Member 1 | Project Lead / Backend Developer |
-| Member 2 | Frontend Developer - Complaint Form |
-| Member 3 | Frontend Developer - Dashboard |
-| Member 4 | Frontend Developer - Admin Panel |
-| Member 5 | Database & API Integration |
-| Member 6 | Testing & Deployment on Render |
-| Member 7 | Documentation & Presentation |
+| MUHAMMADZAINILABIDINA SAMMANI- UG22CSC1052
+ | Project Lead / Backend Developer, Documentation & Presentation|
+| MARYAM MUHAMMAD YUSUF- UG22CSC1090 | Frontend Developer - Complaint Form |
+| NASIR ABDULLAHI- UG20CSC1083 | Frontend Developer - Dashboard |
+| AISHA ABUBAKAR DANGI- UG20CSC1025 | Frontend Developer - Admin Panel |
+| MUHAMMAD SANI SALISU- UG22CSC1033 | Database & API Integration |
+| SADIK MUDASSIR ADAM- UG22CSC1071 | Testing & Deployment on Render |
 
 ## Contribution
-All 7 members contributed to design, development, testing and documentation of HostelFix.
+All 6 members contributed to design, development, testing and documentation of HostelFix.
 ## Run Locally
